@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1777133129 source:c:\mycode\initiere\vectori\main.cpp
+	"tema.h"
+	<iostream>
+
+1776793535 c:\mycode\initiere\vectori\solutii.h
+	"functii.h"
+
+1776793535 c:\mycode\initiere\vectori\functii.h
+	<iostream>
+	<fstream>
+
+1776794259 c:\mycode\initiere\vectori\tema.h
+
